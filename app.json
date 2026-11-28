@@ -1,13 +1,15 @@
 {
   "expo": {
-    "name": "grocery-app",
+    "name": "Easy Grocery",
     "slug": "grocery-app",
+    "scheme": "easygrocery",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yuva.easygrocery"
     },
     "android": {
       "adaptiveIcon": {
@@ -20,6 +22,19 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Take a photo of your item so you can recognise it in your list. / உங்கள் பொருளை எளிதாக அடையாளம் காண புகைப்படம் எடுக்க.",
+          "photosPermission": "Choose a photo of your item from your gallery. / கேலரியில் இருந்து பொருளின் புகைப்படத்தைத் தேர்வு செய்ய.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
